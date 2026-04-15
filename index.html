@@ -1,0 +1,191 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Na Raça</title>
+    <style>
+        :root {
+            --primary: #1a1a1a;
+            --accent: #d4af37; /* Dourado */
+            --text-light: #f4f4f4;
+            --gray: #333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--primary);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        header {
+            background: rgba(0,0,0,0.9);
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 2px solid var(--accent);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            color: var(--accent);
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .about {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .gallery-item {
+            border: 1px solid var(--gray);
+            border-radius: 8px;
+            overflow: hidden;
+            background: #222;
+            transition: transform 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            border-color: var(--accent);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .info-box {
+            background: var(--gray);
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+            border-left: 5px solid var(--accent);
+        }
+
+        .price-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .price-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #444;
+        }
+
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 40px;
+            margin-top: 50px;
+        }
+
+        .btn {
+            background: var(--accent);
+            color: #000;
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Barbearia Na Raça</h1>
+        <p>Referência em Contagem - MG</p>
+    </header>
+
+    <section class="hero">
+        <h2>Tradição e Modernidade</h2>
+        <p>O melhor atendimento do Bairro Santa Helena</p>
+        <a href="#contato" class="btn">Agendar Horário</a>
+    </section>
+
+    <div class="container">
+        <section class="about">
+            <h3>Sobre o Barbeiro</h3>
+            <p>Com mais de 5 anos de experiência na região de Contagem, nosso mestre barbeiro combina técnicas clássicas de tesoura com os degradês mais modernos do mercado. Localizado no coração do Santa Helena, nosso espaço foi projetado para o seu conforto.</p>
+        </section>
+
+        <h3>Portfólio de Cortes</h3>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=400" alt="Corte Degradê">
+                <div style="padding: 10px;">Low Fade Texturizado</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1599351431247-f5091e3c339a?q=80&w=400" alt="Barba">
+                <div style="padding: 10px;">Barboterapia Premium</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1532710093739-9470acff878f?q=80&w=400" alt="Social">
+                <div style="padding: 10px;">Social Clássico na Tesoura</div>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <h3>Tabela de Serviços</h3>
+            <ul class="price-list">
+                <li><span>Corte Masculino</span> <span>R$ 45,00</span></li>
+                <li><span>Barba com Toalha Quente</span> <span>R$ 35,00</span></li>
+                <li><span>Combo (Corte + Barba)</span> <span>R$ 70,00</span></li>
+                <li><span>Pezinho e Sobrancelha</span> <span>R$ 20,00</span></li>
+            </ul>
+        </div>
+
+        <section id="contato" class="info-box" style="background: transparent; border: 1px solid var(--accent);">
+            <h3>Localização e Contato</h3>
+            <p>R. Passos, 154 - Loja 01 - Santa Helena, Contagem - MG, 32015-030</p>
+            <p>Contato: (31) 99908-9455</p>
+            <p>Terça a Sábado: 09:00 às 20:00</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Barbearia Na Raça - Todos os direitos reservados.</p>
+        <p>Desenvolvido por <a href="https://www.instagram.com/mirandelasdevs/">mirandelas/a></p>
+    </footer>
+
+</body>
+</html>
